@@ -677,7 +677,6 @@
         public static string QueryModificarActividadFisica = @"                             					
 			    UPDATE ActividadFisica
                     SET
-                        Fecha = @Fecha,
                         NivelActividadFisica = @NivelActividadFisica
                     WHERE IdPaciente = @IdPaciente
                       AND IdActividadFisica = @IdActividadFisica
