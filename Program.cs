@@ -20,7 +20,7 @@ var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(keyString));
 
 builder.WebHost.ConfigureKestrel(serverOptions =>
 {
-    //serverOptions.ListenAnyIP(int.Parse(port));
+    serverOptions.ListenAnyIP(int.Parse(port));
 });
 
 // ============================================
