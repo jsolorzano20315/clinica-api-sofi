@@ -851,7 +851,6 @@
         public static string QueryModificarExamenFisico = @"                                					
 			    UPDATE ExamenFisico
                     SET
-                        Fecha = @Fecha,
                         PresionArterial = @PresionArterial,
                         FrecuenciaCardiaca = @FrecuenciaCardiaca,
                         FrecuenciaRespiratoria = @FrecuenciaRespiratoria,
@@ -905,7 +904,6 @@
         public static string QueryModificarIMC = @"                                 					
 			     UPDATE MC
                 SET
-                    Fecha = @Fecha,
                     Peso = @Peso,
                     Estatura = @Estatura,
                     IndiceMasaCorporal = @IndiceMasaCorporal

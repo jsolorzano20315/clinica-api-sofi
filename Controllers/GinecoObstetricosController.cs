@@ -216,7 +216,7 @@ namespace ClinicaAPI.Controllers
                         parametrosEditar.Add("@IdPaciente", id);
                         parametrosEditar.Add("@IdGinecoObstetrico", model.IdGinecoObstetrico);
                         parametrosEditar.Add("@Clinica", model.Clinica);
-                        //parametrosEditar.Add("@Fecha", DateTime.Now);
+                        parametrosEditar.Add("@Fecha", DateTime.Now);
 
                         parametrosEditar.Add(
                             "@Gestaciones",
