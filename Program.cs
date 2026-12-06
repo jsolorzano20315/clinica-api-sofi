@@ -18,6 +18,7 @@ var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(keyString));
 
  var port = Environment.GetEnvironmentVariable("PORT") ?? "10000";
 
+
 builder.WebHost.ConfigureKestrel(serverOptions =>
 {
     serverOptions.ListenAnyIP(int.Parse(port));
